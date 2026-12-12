@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me | Helina Worku</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2 class="logo">Helina Worku</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main style="padding: 60px 10%; text-align: center;">
+    <h1 style="color: #7546a8; margin-bottom: 12px;">Contact Me</h1>
+    <p style="color: #444; margin-bottom: 25px;">
+      Send a message directly to my email (<strong>helinaworku31@gmail.com</strong>).
+    </p>
+
+    <form action="mailto:helinaworku31@gmail.com" method="POST" enctype="text/plain"
+          style="max-width: 500px; margin: 0 auto; padding: 25px; border-radius: 15px; background: #ffffff; box-shadow: 0 2px 10px #ddd; text-align: left;">
+      <label for="name" style="display: block; margin-bottom: 6px; font-weight: bold;">Name:</label>
+      <input type="text" id="name" name="Name" required
+             style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 8px;">
+
+      <label for="email" style="display: block; margin-bottom: 6px; font-weight: bold;">Email:</label>
+      <input type="email" id="email" name="Email" required
+             style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 8px;">
+
+      <label for="message" style="display: block; margin-bottom: 6px; font-weight: bold;">Message:</label>
+      <textarea id="message" name="Message" rows="5" required
+                style="width: 100%; padding: 10px; margin-bottom: 18px; border: 1px solid #ccc; border-radius: 8px;"></textarea>
+
+      <button type="submit"
+              style="width: 100%; background-color: #7546a8; color: #ffffff; padding: 12px; border: none; border-radius: 8px; font-size: 16px; cursor: pointer;">
+        Send Message
+      </button>
+    </form>
+  </main>
+
+  <footer>
+    <h3>Helina Worku</h3>
+    <p>Information Systems Student</p>
+    <div class="footer-links">
+      <a href="https://github.com/helina-worku" target="_blank">GitHub</a>
+    </div>
+    <p class="copyright">© 2026 Helina Worku. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
