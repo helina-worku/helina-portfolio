@@ -411,6 +411,26 @@ html {
 .about-box p:last-child {
   margin-bottom: 0;
 }
+.top-dark-btn {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 1000;
+    padding: 8px 16px;
+    border: 1px solid #888;
+    border-radius: 6px;
+    background-color: #f4f4f4;
+    color: #333;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+body.dark-mode .top-dark-btn {
+    background-color: #333;
+    color: #fff;
+    border-color: #666;
+}
 
 .back-btn {
     display: inline-block;
@@ -478,3 +498,8 @@ html {
 .education-card ul {
     padding-left: 18px;
 }
+body.dark-mode, body.dark-mode section, body.dark-mode header { background: #181622; color: #e8e6f0; }
+body.dark-mode .contact-content, body.dark-mode .about-box, body.dark-mode .skill-box, body.dark-mode .project-box, body.dark-mode .goal-box, body.dark-mode .education-card { background: #262236; color: #e8e6f0; }
+body.dark-mode a, body.dark-mode h2, body.dark-mode h3 { color: #c79dff; }
+body.dark-mode .education-card p, body.dark-mode .education-card li, body.dark-mode .skill-box p { color: #e2e8f0; }
+body.dark-mode p, body.dark-mode li { color: #e2e8f0; }

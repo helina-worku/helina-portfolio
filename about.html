@@ -5,27 +5,75 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me - Helina Worku</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .top-dark-btn {
+            position: fixed;
+            top: 20px;
+            right: 25px;
+            z-index: 1000;
+            padding: 8px 16px;
+            border: 1px solid #888;
+            border-radius: 6px;
+            background-color: #f4f4f4;
+            color: #333;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .top-dark-btn:hover {
+            background-color: #e0e0e0;
+        }
+
+        body.dark-mode .top-dark-btn {
+            background-color: #333333;
+            color: #ffffff;
+            border-color: #666666;
+        }
+    </style>
 </head>
 <body>
-    
-<section class="about" id="about">
+    <button type="button" id="themeToggle" class="top-dark-btn">Dark Mode</button>
 
-    <h2>About Me</h2>
+    <section class="about" id="about">
+        <h2>About Me</h2>
 
-    <div class="about-box">
-    <h3>Who Am I?</h3>
+        <div class="about-box">
+            <h3>Who Am I?</h3>
 
-    <p>
-      I am Helina Worku, an Information Systems student at the University of Gondar with a strong interest in technology and computer science. I am interested in web development, computer applications, and data entry.
-    </p>
+            <p>
+                I am Helina Worku, an Information Systems student at the University of Gondar with a strong interest in technology and computer science. I am interested in web development, computer applications, and data entry.
+            </p>
 
-    <p>
-      I have basic knowledge of HTML and CSS, and I am always eager to learn new skills and improve my technical abilities. I enjoy solving problems, exploring new technologies, and working on practical projects.
-    </p>
+            <p>
+                I have basic knowledge of HTML and CSS, and I am always eager to learn new skills and improve my technical abilities. I enjoy solving problems, exploring new technologies, and working on practical projects.
+            </p>
 
-    <p>
-      I consider myself a hardworking, responsible, and motivated learner. My goal is to gain more knowledge and practical experience and build a successful career in the field of Information Systems.
-    </p>
-  </div>
+            <p>
+                I consider myself a hardworking, responsible, and motivated learner. My goal is to gain more knowledge and practical experience and build a successful career in the field of Information Systems.
+            </p>
+        </div>
+    </section>
 
-</section>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const KEY = "helinaportfolioDarkMode";
+            const btn = document.getElementById("themeToggle");
+            if (!btn) return;
+
+            function applyTheme(isDark) {
+                document.body.classList.toggle("dark-mode", isDark);
+                btn.textContent = isDark ? "Light Mode" : "Dark Mode";
+                localStorage.setItem(KEY, isDark ? "true" : "false");
+            }
+
+            applyTheme(localStorage.getItem(KEY) === "true");
+
+            btn.addEventListener("click", () => {
+                applyTheme(!document.body.classList.contains("dark-mode"));
+            });
+        });
+    </script>
+</body>
+</html>
